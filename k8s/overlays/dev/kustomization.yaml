@@ -8,8 +8,8 @@ resources:
 images:
 - name: backend
   newName: bhatshivani/backend
-  newTag: v6.0.0-sha-50b3e4a
+  newTag: v6.1.0-sha-e0ce104
 configMapGenerator:
 - literals:
-  - APP_VERSION=backend-v6.0.0-sha-50b3e4a
+  - APP_VERSION=backend-v6.1.0-sha-e0ce104
   name: backend-config
